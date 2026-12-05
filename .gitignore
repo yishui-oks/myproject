@@ -27,3 +27,7 @@ Thumbs.db
 # 本地模型 / 大文件
 *.gguf
 *.safetensors
+
+# 本地预览截图 / 临时目录
+.preview/
+Untitled-*.txt

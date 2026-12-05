@@ -1,0 +1,10 @@
+{
+  "name": "sahm-ai-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arabic RTL landing page for Google Search Ads (Saudi market) — AI stock analysis",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
