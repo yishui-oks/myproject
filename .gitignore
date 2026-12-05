@@ -1,0 +1,29 @@
+# 依赖
+node_modules/
+vendor/
+.venv/
+__pycache__/
+
+# 环境与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# 构建产物
+dist/
+build/
+*.log
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+.idea/
+
+# 本地模型 / 大文件
+*.gguf
+*.safetensors
